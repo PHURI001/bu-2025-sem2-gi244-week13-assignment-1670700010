@@ -23,9 +23,9 @@ public class MoveLeft : MonoBehaviour
 
         transform.Translate(Vector3.left * speed * Time.deltaTime);
 
-        if (transform.position.x < -15 && gameObject.CompareTag("Obstacle"))
-        {
-            Destroy(gameObject);
-        }
+        //if (transform.position.x < -15 && gameObject.CompareTag("Obstacle"))
+        //{
+        //    Destroy(gameObject);
+        //}
     }
 }
